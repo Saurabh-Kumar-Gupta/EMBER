@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Ember</string>
+    <string name="title_activity_main">Ember</string>
+    <string name="package_name">com.guptaji.tasks</string>
+    <string name="custom_url_scheme">com.guptaji.tasks</string>
+    <string name="default_web_client_id">371517931828-nbhcn3mb3c73agbc6i53j1vr7maruis9.apps.googleusercontent.com</string>
+    <string name="server_client_id">371517931828-nbhcn3mb3c73agbc6i53j1vr7maruis9.apps.googleusercontent.com</string>
+</resources>

@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "371517931828",
+    "project_id": "ember-e1fa4",
+    "storage_bucket": "ember-e1fa4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:371517931828:android:149fe058015d163b9ba561",
+        "android_client_info": {
+          "package_name": "com.guptaji.tasks"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "371517931828-nbhcn3mb3c73agbc6i53j1vr7maruis9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_0Xh5PgfQRnSD6T0IXgy1vAT2QoynD9s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "371517931828-nbhcn3mb3c73agbc6i53j1vr7maruis9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,11 @@
+{
+  "appId": "com.guptaji.tasks",
+  "appName": "Ember",
+  "webDir": "www",
+  "plugins": {
+    "FirebaseAuthentication": {
+      "skipNativeAuth": false,
+      "providers": ["google.com"]
+    }
+  }
+}
