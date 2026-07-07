@@ -7,5 +7,6 @@ export default defineConfig({
   build: {
     outDir: '../www',
     emptyOutDir: true,
+    chunkSizeWarningLimit: 2000,
   }
 })
